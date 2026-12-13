@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Sat, 12 Dec 2026 15:23:15 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 14:10:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,69 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[datasette-auth-atproto 0.1 Release]]></title>
+            <link>https://digestweb.dev/articles/2026-12-12/datasette-auth-atproto-0-1</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-12/datasette-auth-atproto-0-1</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Version 0.1 of the new Datasette authentication plugin lets users sign in using any AT Protocol identifier.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Official release of datasette-auth-atproto version 0.1.
+- Allows authentication via Bluesky handles or AT Protocol identifiers.
+- Requires zero upstream setup with third-party identity providers.
+- Uses domain-style handles similar to modern LLM login flows.
+
+## Our Commentary
+
+I genuinely love zero-setup plugins. If authentication can be this frictionless everywhere else, maybe we can finally stop dreading setting up login flows for internal tools.
+
+Original Link: https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/251/800/450" length="0" type="image//id/251/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[How US and Chinese LLMs Build on Each Other]]></title>
+            <link>https://digestweb.dev/articles/2026-12-12/how-us-and-chinese-llms-build-on-each-other</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-12/how-us-and-chinese-llms-build-on-each-other</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An exploration of component origins in modern LLM architectures and how research ideas travel across borders.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Traces the lineage of architectural components in modern language models.
+- Examines the cross-pollination of research ideas between US and Chinese labs.
+- Explores how open-source and academic papers accelerate global AI development.
+- Breaks down specific foundational techniques and where they first appeared.
+
+## Our Commentary
+
+It's refreshing to see a breakdown that looks past the geopolitical noise and just follows the actual science. We forget how much open research depends on labs bouncing ideas back and forth across the Pacific. I love tracing where these architectures actually came from.
+
+Original Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on]]></content:encoded>
+            <author>Sebastian Raschka</author>
+            <enclosure url="https://substackcdn.com/image/fetch/$s_!e5Jq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Sign in with Bluesky for Datasette]]></title>
+            <link>https://digestweb.dev/articles/2026-12-12/sign-in-with-bluesky-for-datasette</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-12/sign-in-with-bluesky-for-datasette</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An introduction to the new datasette-auth-atproto plugin, bringing Bluesky authentication to Datasette instances.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Introduces the new datasette-auth-atproto plugin for Datasette.
+- Enables 'Sign in with Bluesky' or any AT Protocol identity instantly.
+- Eliminates the need to configure third-party OAuth providers like GitHub or Google.
+- Explores Datasette's underlying approach to permissions and authentication.
+
+## Our Commentary
+
+Not having to mess with GitHub or Google OAuth labyrinthine dashboard settings just to add auth is a massive win. AT Protocol actually making identity portable for self-hosted tools like Datasette feels like a glimpse of a much nicer web.
+
+Original Link: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[SolidJS 1.9.21 Adds NPM Trusted Publishing & Provenance]]></title>
             <link>https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing</link>

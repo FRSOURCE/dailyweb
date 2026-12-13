@@ -11,6 +11,42 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-12/datasette-auth-atproto-0-1",
+            "content_html": "## Summary & Key Takeaways\n\n- Official release of datasette-auth-atproto version 0.1.\n- Allows authentication via Bluesky handles or AT Protocol identifiers.\n- Requires zero upstream setup with third-party identity providers.\n- Uses domain-style handles similar to modern LLM login flows.\n\n## Our Commentary\n\nI genuinely love zero-setup plugins. If authentication can be this frictionless everywhere else, maybe we can finally stop dreading setting up login flows for internal tools.\n\nOriginal Link: https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+            "url": "https://digestweb.dev/articles/2026-12-12/datasette-auth-atproto-0-1",
+            "title": "datasette-auth-atproto 0.1 Release",
+            "summary": "Version 0.1 of the new Datasette authentication plugin lets users sign in using any AT Protocol identifier.",
+            "image": "https://picsum.photos/id/251/800/450",
+            "date_modified": "2026-12-12T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-12/how-us-and-chinese-llms-build-on-each-other",
+            "content_html": "## Summary & Key Takeaways\n\n- Traces the lineage of architectural components in modern language models.\n- Examines the cross-pollination of research ideas between US and Chinese labs.\n- Explores how open-source and academic papers accelerate global AI development.\n- Breaks down specific foundational techniques and where they first appeared.\n\n## Our Commentary\n\nIt's refreshing to see a breakdown that looks past the geopolitical noise and just follows the actual science. We forget how much open research depends on labs bouncing ideas back and forth across the Pacific. I love tracing where these architectures actually came from.\n\nOriginal Link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+            "url": "https://digestweb.dev/articles/2026-12-12/how-us-and-chinese-llms-build-on-each-other",
+            "title": "How US and Chinese LLMs Build on Each Other",
+            "summary": "An exploration of component origins in modern LLM architectures and how research ideas travel across borders.",
+            "image": "https://substackcdn.com/image/fetch/$s_!e5Jq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png",
+            "date_modified": "2026-12-12T00:00:00.000Z",
+            "author": {
+                "name": "Sebastian Raschka"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-12/sign-in-with-bluesky-for-datasette",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces the new datasette-auth-atproto plugin for Datasette.\n- Enables 'Sign in with Bluesky' or any AT Protocol identity instantly.\n- Eliminates the need to configure third-party OAuth providers like GitHub or Google.\n- Explores Datasette's underlying approach to permissions and authentication.\n\n## Our Commentary\n\nNot having to mess with GitHub or Google OAuth labyrinthine dashboard settings just to add auth is a massive win. AT Protocol actually making identity portable for self-hosted tools like Datasette feels like a glimpse of a much nicer web.\n\nOriginal Link: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+            "url": "https://digestweb.dev/articles/2026-12-12/sign-in-with-bluesky-for-datasette",
+            "title": "Sign in with Bluesky for Datasette",
+            "summary": "An introduction to the new datasette-auth-atproto plugin, bringing Bluesky authentication to Datasette instances.",
+            "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+            "date_modified": "2026-12-12T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing",
             "content_html": "## Summary & Key Takeaways\n\n- SolidJS v1.9.21 brings minor patch changes under the hood.\n- Implements publishing from CI using npm trusted publishing.\n- Adds provenance attestation to secure the supply chain.\n- Ensures smooth installation under strict package manager policies.\n\n## Our Commentary\n\nSupply chain security updates might not sound glamorous, but getting proper provenance into the mix is a quiet win for everyone downstream.\n\nOriginal Link: https://github.com/solidjs/solid/releases/tag/solid-js%401.9.21",
             "url": "https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing",
