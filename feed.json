@@ -11,6 +11,180 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-15/anthropic-economic-index-data-release-december-2026",
+            "content_html": "## Summary & Key Takeaways\n\n- Transitions the Anthropic Economic Index to a monthly publication schedule.\n- Provides tracking data through October 2026 for researchers and policymakers.\n\n## Our Commentary\n\nMore open data is always a win, even if monthly economic snapshots tend to generate more noise than signal. Still, watching these datasets pile up gives us a front-row seat to the industrial experiment.\n\nOriginal Link: https://www.anthropic.com/research/economic-index-data-release-december-2026",
+            "url": "https://digestweb.dev/articles/2026-12-15/anthropic-economic-index-data-release-december-2026",
+            "title": "Anthropic Economic Index Data Release",
+            "summary": "Anthropic shifts to monthly data releases for tracking ongoing AI adoption trends.",
+            "image": "https://assets.claude.com/b58c22ba4e0587e181a5c18a5f9155f55ec8ba57.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/anthropic-economic-index-report-undercurrents",
+            "content_html": "## Summary & Key Takeaways\n\n- Links higher AI exposure to faster labor productivity growth in US industries.\n- Finds no visible aggregate effect on unemployment or wages yet.\n- Notes measurable shifts in individual career plans and day-to-day job tasks.\n\n## Our Commentary\n\nThe data around AI and employment remains delightfully messy and hard to pin down. Productivity ticks up while wages hold steady, creating a weird limbo where everyone feels the tectonic plates shifting without knowing where they'll land.\n\nOriginal Link: https://www.anthropic.com/research/economic-index-december-2026-report",
+            "url": "https://digestweb.dev/articles/2026-12-15/anthropic-economic-index-report-undercurrents",
+            "title": "Anthropic Economic Index Report: Undercurrents",
+            "summary": "Anthropic's latest economic report tracks AI exposure, labor productivity, and shifting job tasks.",
+            "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/can-you-trust-hugging-face-downloads",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the validity of download metrics in tracking open-source AI growth.\n- Highlights constant acceleration in local model deployment throughout the year.\n\n## Our Commentary\n\nWe spend way too much time staring at raw download numbers as if they represent active users. It's refreshing to see someone pump the brakes and ask what those metrics actually tell us about how models live on local hardware.\n\nOriginal Link: https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+            "url": "https://digestweb.dev/articles/2026-12-15/can-you-trust-hugging-face-downloads",
+            "title": "Can you trust Hugging Face downloads as a metric of success?",
+            "summary": "Nathan Lambert examines whether Hugging Face download counts accurately reflect local AI model adoption.",
+            "image": "https://substackcdn.com/image/fetch/$s_!JuP8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Nathan Lambert"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/debugging-mobile-applications-real-devices",
+            "content_html": "## Summary & Key Takeaways\n\n- Outlines common mobile app debugging challenges across different devices, OS versions, and network conditions.\n- Provides best practices and tooling recommendations for catching bugs before user deployment.\n\n## Our Commentary\n\nEmulators lie to you constantly, so debugging on real hardware is an unavoidable rite of passage. Having a solid guide to clear up device-specific network and rendering gremlins is always welcome.\n\nOriginal Link: https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+            "url": "https://digestweb.dev/articles/2026-12-15/debugging-mobile-applications-real-devices",
+            "title": "Debugging Mobile Applications On Real Devices",
+            "summary": "Smashing Magazine shares strategies, challenges, and best practices for debugging mobile apps on physical hardware.",
+            "image": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/enterprise-ai-use-accelerates-in-2026",
+            "content_html": "## Summary & Key Takeaways\n\n- Highlights a doubling of enterprise AI use across industries over the past year.\n- Tracks the mainstream spread of autonomous agents into corporate workflows.\n- Outlines preparations for agent-dominated enterprise infrastructure.\n\n## Our Commentary\n\nEvery enterprise vendor is shouting from the rooftops about agents taking over corporate IT. The gap between companies successfully deploying these workflows and those still figuring out basic prompts is getting hilariously wide.\n\nOriginal Link: https://openai.com/index/enterprise-ai-in-2027",
+            "url": "https://digestweb.dev/articles/2026-12-15/enterprise-ai-use-accelerates-in-2026",
+            "title": "Enterprise AI Use Accelerates in 2026",
+            "summary": "OpenAI reviews enterprise AI growth and the widening gap between tech-forward firms and others.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&amp;h=900&amp;fit=fill",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/evidence-from-scaling-agents-at-anthropic",
+            "content_html": "## Summary & Key Takeaways\n\n- Reports that autonomous agents now outnumber human employees internally.\n- Details how agents execute longer, more open-ended tasks in collaborative teams.\n- Evaluates how larger agent teams accelerate research milestones in AI and science.\n\n## Our Commentary\n\nThere is something genuinely eerie about an AI company admitting that agents outnumber human staffers. Watching these systems collaborate on open-ended work at scale feels like watching science fiction leak into the weekly standup.\n\nOriginal Link: https://www.anthropic.com/institute/scaling-agents",
+            "url": "https://digestweb.dev/articles/2026-12-15/evidence-from-scaling-agents-at-anthropic",
+            "title": "Evidence from Scaling Agents at Anthropic",
+            "summary": "Anthropic shares internal findings on deploying large teams of autonomous agents for R&D.",
+            "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/frame-sizing-css-property",
+            "content_html": "## Summary & Key Takeaways\n\n- Explains the frame-sizing CSS property for iframes.\n- Automatically adjusts horizontal or vertical iframe dimensions to match the embedded document.\n\n## Our Commentary\n\nIframes sizing themselves automatically feels like a minor quality-of-life miracle that we've wanted for a decade. It's wonderful seeing these awkward layout quirks finally get native CSS solutions.\n\nOriginal Link: https://css-tricks.com/almanac/properties/f/frame-sizing/",
+            "url": "https://digestweb.dev/articles/2026-12-15/frame-sizing-css-property",
+            "title": "The frame-sizing CSS Property",
+            "summary": "CSS-Tricks highlights the frame-sizing property for matching iframe dimensions to embedded content.",
+            "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/pragmatic-modern-css-volume-1",
+            "content_html": "## Summary & Key Takeaways\n\n- Announces a short, affordable skills course targeting modern CSS features.\n- Addresses survey feedback showing developer demand for bite-sized, focused learning over massive masterclasses.\n- Focuses on breaking down modern CSS capabilities to overcome browser support hesitation.\n\n## Our Commentary\n\nThe era of the sprawling £300 video course is mercifully gasping its last breath. Developers want small, targeted shots of espresso knowledge that they can actually finish over a weekend without losing their minds.\n\nOriginal Link: https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=articles-rss-feed",
+            "url": "https://digestweb.dev/articles/2026-12-15/pragmatic-modern-css-volume-1",
+            "title": "Pragmatic Modern CSS Volume #1",
+            "summary": "Piccalilli announces a new focused, affordable short course on modern CSS capabilities.",
+            "image": "https://piccalil.li/images/course-landers/pragmatic-modern-css/social-share-data-capture.png",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/rollup-v4-71-1",
+            "content_html": "## Summary & Key Takeaways\n\n- Prevents accidental double-declarations from unused anonymous classes with side effects.\n- Retains unary plus on BigInt literals to correctly trigger TypeErrors.\n- Ensures AMD and SystemJS module IDs are properly escaped in generated code.\n\n## Our Commentary\n\nSmall bundler fixes keep the wheels turning without breaking a sweat. We appreciate the careful handling of edge cases like BigInt side effects, even if it's strictly routine maintenance.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v4.71.1",
+            "url": "https://digestweb.dev/articles/2026-12-15/rollup-v4-71-1",
+            "title": "Rollup v4.71.1",
+            "summary": "Rollup v4.71.1 fixes double-declarations, BigInt side effects, and AMD module ID escaping.",
+            "image": "https://opengraph.githubassets.com/d572dd00a6f2bb75d8fff840e377a06c11bd2ae947a4df2d23e3b1e55a523f87/rollup/rollup/releases/tag/v4.71.1",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/vite-v8-4-4",
+            "content_html": "## Summary & Key Takeaways\n\n- Fixes source positions for worker options and /public import errors.\n- Resolves asset watching issues in bundled mode.\n- Addresses fallback page races in bundled dev server.\n- Updates rolldown-related dependencies.\n- Enables sourcemaps for native import glob plugins during development.\n\n## Our Commentary\n\nJust another minor drop on the road to whatever comes next. It's great to see rolldown dependencies getting continuous love under the hood, but nothing here is going to force an immediate upgrade panic.\n\nOriginal Link: https://github.com/vitejs/vite/releases/tag/v8.4.4",
+            "url": "https://digestweb.dev/articles/2026-12-15/vite-v8-4-4",
+            "title": "Vite v8.4.4",
+            "summary": "Vite v8.4.4 fixes worker options, asset watching, and sourcemap behavior.",
+            "image": "https://opengraph.githubassets.com/f4365474b889a471ba40cbeb6da8ead88bb24f8c66346708e97c7e1b89801edc/vitejs/vite/releases/tag/v8.4.4",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/chris-corner-cross-medium-aesthetics",
+            "content_html": "## Summary & Key Takeaways\n\n- Features an interactive web toy that lets users blast apart DOM elements with physics.\n- Explores playful cross-medium aesthetics on the web.\n\n## Our Commentary\n\nBlowing up DOM elements with futuristic weapons is a timeless Friday afternoon pastime. Sometimes you just need to remind yourself that the browser is a giant digital toy box.\n\nOriginal Link: https://blog.codepen.io/2026/12/14/chris-corner-cross-medium-aesthetics/",
+            "url": "https://digestweb.dev/articles/2026-12-14/chris-corner-cross-medium-aesthetics",
+            "title": "Chris’ Corner: Cross-Medium Aesthetics",
+            "summary": "Chris Coyier checks out Destroy Any Website for physics-based DOM destruction fun.",
+            "image": "https://blog.codepen.io/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-3.58.15-PM.png",
+            "date_modified": "2026-12-14T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/is-insurance-the-answer-for-frontier-ai-safety",
+            "content_html": "## Summary & Key Takeaways\n\n- Investigates the viability of third-party insurance for high-end AI research labs.\n- Discusses independent risk assessment as a check on autonomous agent development.\n\n## Our Commentary\n\nApplying actuary science to frontier AI labs sounds like a joke until you realize how completely outmatched traditional regulators are. Turning risk management over to cold-blooded insurance math might actually be the most realistic safety guardrail we have.\n\nOriginal Link: https://openai.com/index/is-insurance-the-answer",
+            "url": "https://digestweb.dev/articles/2026-12-14/is-insurance-the-answer-for-frontier-ai-safety",
+            "title": "Is Insurance the Answer for Frontier AI Safety?",
+            "summary": "Dean Ball explores how independent insurance assessments could price the risk of runaway AI agents.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&amp;h=900&amp;fit=fill",
+            "date_modified": "2026-12-14T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/meet-skydive-chatgpt-controls-your-mac",
+            "content_html": "## Summary & Key Takeaways\n\n- Enables real-time screen viewing and OS operation through ChatGPT.\n- Supports both typed and voice-driven instructions for live user guidance.\n\n## Our Commentary\n\nGiving an LLM direct visual and operational control over your local machine feels like crossing a massive psychological rubicon. It's an incredible engineering feat, but letting an AI click around your desktop while you watch makes the hair on your arms stand up.\n\nOriginal Link: https://openai.com/index/meet-skydive",
+            "url": "https://digestweb.dev/articles/2026-12-14/meet-skydive-chatgpt-controls-your-mac",
+            "title": "Meet Skydive: ChatGPT Controls Your Mac",
+            "summary": "Skydive allows ChatGPT to see and operate your macOS environment in real-time.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill",
+            "date_modified": "2026-12-14T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/recalculating-how-we-use-webassembly",
+            "content_html": "## Summary & Key Takeaways\n\n- Argues that AI absorbs the toolchain and FFI binding friction that traditionally held teams back from WASM.\n- Identifies a massive new demand for fast, portable sandboxes driven by agent workflows.\n- Points to edge compute, plugin systems, and multi-client shared logic as prime use cases.\n\n## Our Commentary\n\nWhen Sarah Drasner tells you to take a fresh look at WebAssembly because AI ate all the annoying boilerplate, you listen. The math on sandboxing agent-generated code changes completely when an LLM writes the complex bindings for you.\n\nOriginal Link: https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+            "url": "https://digestweb.dev/articles/2026-12-14/recalculating-how-we-use-webassembly",
+            "title": "Recalculating How We Use WebAssembly",
+            "summary": "Sarah Drasner highlights how AI tooling reduces WASM friction and fuels portable sandboxing.",
+            "image": "https://picsum.photos/id/784/800/450",
+            "date_modified": "2026-12-14T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/refactoring-tables-in-datasette-extract-columns",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds a visual UI to Datasette for denormalizing and splitting table columns.\n- Leverages the underlying sqlite-utils column extraction mechanism.\n- Simplifies foreign key relationship creation for messy datasets.\n\n## Our Commentary\n\nData cleaning usually makes us want to stare at a blank wall for an hour, but Simon's UI additions for SQLite make schema refactoring look almost therapeutic. Small ergonomic wins in developer tools are always worth celebrating.\n\nOriginal Link: https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+            "url": "https://digestweb.dev/articles/2026-12-14/refactoring-tables-in-datasette-extract-columns",
+            "title": "Refactoring Tables in Datasette with Extract Columns",
+            "summary": "Simon Willison demonstrates a new UI for normalizing tables in Datasette using sqlite-utils.",
+            "image": "https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg",
+            "date_modified": "2026-12-14T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/small-model-edits-and-ai-refusal-defenses",
+            "content_html": "## Summary & Key Takeaways\n\n- Tests 'Fool's Gold' defense mechanisms against un-refusal techniques like Sparbliterate.\n- Demonstrates that training-based safety defenses can remain resilient even when quick model edits strip refusal behaviors.\n\n## Our Commentary\n\nThe eternal cat-and-mouse game between jailbreakers and safety researchers continues to fascinate. Watching simple weights get tweaked to remove guardrails only for deeper training defenses to hold ground proves how stubborn neural networks really are.\n\nOriginal Link: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+            "url": "https://digestweb.dev/articles/2026-12-14/small-model-edits-and-ai-refusal-defenses",
+            "title": "Small Model Edits and AI Refusal Defenses",
+            "summary": "Microsoft researchers test how training-based defenses withstand attempts to strip AI safety refusals.",
+            "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/FoolsGold-TWLIFB-1200x627-1.png",
+            "date_modified": "2026-12-14T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/sqlite-utils-v4-4",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces before_swap callbacks for table.transform() and table.extract().\n- Allows inspection and modification of replacement tables post-copy before swapping.\n- Features edge-case implementations suggested by AI coding assistants.\n\n## Our Commentary\n\nA tiny, perfectly formed release for SQLite tinkerers. Getting a clean hook right before a table swap feels like the kind of thoughtful API design that saves three hours of debugging on a random Tuesday.\n\nOriginal Link: https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+            "url": "https://digestweb.dev/articles/2026-12-14/sqlite-utils-v4-4",
+            "title": "sqlite-utils v4.4",
+            "summary": "sqlite-utils 4.4 adds before_swap callback hooks to table transformations and extractions.",
+            "image": "https://picsum.photos/id/360/800/450",
+            "date_modified": "2026-12-14T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-14/webkit-features-safari-27-3",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds native JavaScript Temporal API support.\n- Introduces advanced CSS features including @function, if(), attr(), random-item(), and corner-shape.\n- Implements HTML popover=\"hint\", closedby, and interactive-widget attributes.\n- Bundles 87 new features and 435 bug fixes overall.\n\n## Our Commentary\n\nSeeing Temporal finally land alongside real CSS functions and conditional styling makes us feel like the web platform is having a genuine breakthrough moment. There's something intensely satisfying about watching years of standards proposals transform into actual shipped code in Safari.\n\nOriginal Link: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+            "url": "https://digestweb.dev/articles/2026-12-14/webkit-features-safari-27-3",
+            "title": "WebKit Features in Safari 27.3",
+            "summary": "Safari 27.3 lands with JavaScript Temporal, advanced CSS features, and new HTML elements.",
+            "image": "https://webkit.org/wp-content/uploads/Demo-of-Adaptive-Dark-Mode_light.png",
+            "date_modified": "2026-12-14T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-12/datasette-auth-atproto-0-1",
             "content_html": "## Summary & Key Takeaways\n\n- Official release of datasette-auth-atproto version 0.1.\n- Allows authentication via Bluesky handles or AT Protocol identifiers.\n- Requires zero upstream setup with third-party identity providers.\n- Uses domain-style handles similar to modern LLM login flows.\n\n## Our Commentary\n\nI genuinely love zero-setup plugins. If authentication can be this frictionless everywhere else, maybe we can finally stop dreading setting up login flows for internal tools.\n\nOriginal Link: https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
             "url": "https://digestweb.dev/articles/2026-12-12/datasette-auth-atproto-0-1",
