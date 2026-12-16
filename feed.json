@@ -11,6 +11,18 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-16/datasette-1-0a49-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Datasette 1.0a49 introduces automated column extraction to separate tables via foreign keys.\n- Adds a built-in API explorer for testing queries directly in the browser.\n- Implements a permission-tracking system to record and debug the last 200 checks.\n- Introduces `request_permission_checks()` hooks for custom plugin auditing.\n\n## Our Commentary\n\nSimon Willison's iterative release cadence is a masterclass in building developer tools in public. Column extraction alone solves so many messy SQLite normalization headaches without forcing you to write tedious migration scripts.\n\nOriginal Link: https://simonwillison.net/2026/Dec/16/datasette/",
+            "url": "https://digestweb.dev/articles/2026-12-16/datasette-1-0a49-release",
+            "title": "Datasette 1.0a49 Adds Column Extraction and Permission Debugging",
+            "summary": "The latest alpha release of Datasette introduces data extraction workflows, an updated API explorer, and granular permission tracing.",
+            "image": "https://picsum.photos/id/423/800/450",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-15/anthropic-economic-index-data-release-december-2026",
             "content_html": "## Summary & Key Takeaways\n\n- Transitions the Anthropic Economic Index to a monthly publication schedule.\n- Provides tracking data through October 2026 for researchers and policymakers.\n\n## Our Commentary\n\nMore open data is always a win, even if monthly economic snapshots tend to generate more noise than signal. Still, watching these datasets pile up gives us a front-row seat to the industrial experiment.\n\nOriginal Link: https://www.anthropic.com/research/economic-index-data-release-december-2026",
             "url": "https://digestweb.dev/articles/2026-12-15/anthropic-economic-index-data-release-december-2026",
@@ -29,6 +41,15 @@
             "date_modified": "2026-12-15T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-15/building-orchestrated-custom-tools",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the technical stack behind the Orchestrated portfolio project.\n- Features a custom audio synthesizer built for web interactions.\n- Utilizes GSAP-powered timeline editors for fine-tuned animation control.\n- Integrates a custom CMS tailored specifically to the project's unique data structures.\n\n## Our Commentary\n\nThere is a distinct joy in building bespoke web toys that have no practical business value. Crafting a custom timeline editor just to make a portfolio sing reminds us why frontend development used to feel so playful.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/15/orchestrated/",
+            "url": "https://digestweb.dev/articles/2026-12-15/building-orchestrated-custom-tools",
+            "title": "Building Orchestrated: Custom Synths and Timeline Editors",
+            "summary": "An inside look at the custom tools, audio synths, and GSAP timeline editors built to power an interactive portfolio site.",
+            "image": "https://picsum.photos/id/921/800/450",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-15/can-you-trust-hugging-face-downloads",
             "content_html": "## Summary & Key Takeaways\n\n- Explores the validity of download metrics in tracking open-source AI growth.\n- Highlights constant acceleration in local model deployment throughout the year.\n\n## Our Commentary\n\nWe spend way too much time staring at raw download numbers as if they represent active users. It's refreshing to see someone pump the brakes and ask what those metrics actually tell us about how models live on local hardware.\n\nOriginal Link: https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
             "url": "https://digestweb.dev/articles/2026-12-15/can-you-trust-hugging-face-downloads",
@@ -41,12 +62,57 @@
             }
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-15/datasette-agent-sandbox-0-1a0",
+            "content_html": "## Summary & Key Takeaways\n\n- Establishes a unified interface for sandboxed code execution within Datasette Agent.\n- Decouples agent logic from specific container providers like Fly Sprites.\n- Lays the groundwork for community-contributed sandbox backends.\n\n## Our Commentary\n\nAbstracting the sandbox interface early prevents vendor lock-in for plugin authors. Clean plugin architecture is hard to get right, but this hits the spot.\n\nOriginal Link: https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+            "url": "https://digestweb.dev/articles/2026-12-15/datasette-agent-sandbox-0-1a0",
+            "title": "Datasette-Agent-Sandbox 0.1a0 Released",
+            "summary": "A foundational package providing a generic sandboxing abstraction layer for Datasette Agent extensions.",
+            "image": "https://picsum.photos/id/335/800/450",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/datasette-agent-sandbox-sprites-0-1a0",
+            "content_html": "## Summary & Key Takeaways\n\n- Bridges Datasette Agent workflows with Fly.io's sandboxing infrastructure.\n- First official plugin implementing the new sandboxing abstraction layer.\n- Enables isolated runtime environments for agent-driven database mutations.\n\n## Our Commentary\n\nPlugins like this prove how extensible the Datasette ecosystem really is. It takes modular architecture seriously from day one.\n\nOriginal Link: https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+            "url": "https://digestweb.dev/articles/2026-12-15/datasette-agent-sandbox-sprites-0-1a0",
+            "title": "Datasette-Agent-Sandbox-Sprites 0.1a0 Released",
+            "summary": "A new plugin providing a Fly Sprites backend for executing Datasette Agent code sessions inside isolated sandboxes.",
+            "image": "https://picsum.photos/id/834/800/450",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/datasette-secrets-0-3a1",
+            "content_html": "## Summary & Key Takeaways\n\n- Manages API keys and sensitive credentials directly inside Datasette instances.\n- Stores values securely as encrypted entries within the internal SQLite database.\n- Upgrades the administrative UI and resolves minor underlying bugs.\n\n## Our Commentary\n\nManaging configuration secrets across local tools and lightweight deployments can be surprisingly annoying. Keeping encrypted keys right inside the SQLite file keeps self-hosted dashboards neat and self-contained.\n\nOriginal Link: https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+            "url": "https://digestweb.dev/articles/2026-12-15/datasette-secrets-0-3a1",
+            "title": "Datasette-Secrets 0.3a1 Released",
+            "summary": "An update to the Datasette secrets plugin featuring improved UI and encrypted internal database storage for API keys.",
+            "image": "https://picsum.photos/id/770/800/450",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-15/debugging-mobile-applications-real-devices",
             "content_html": "## Summary & Key Takeaways\n\n- Outlines common mobile app debugging challenges across different devices, OS versions, and network conditions.\n- Provides best practices and tooling recommendations for catching bugs before user deployment.\n\n## Our Commentary\n\nEmulators lie to you constantly, so debugging on real hardware is an unavoidable rite of passage. Having a solid guide to clear up device-specific network and rendering gremlins is always welcome.\n\nOriginal Link: https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
             "url": "https://digestweb.dev/articles/2026-12-15/debugging-mobile-applications-real-devices",
             "title": "Debugging Mobile Applications On Real Devices",
             "summary": "Smashing Magazine shares strategies, challenges, and best practices for debugging mobile apps on physical hardware.",
             "image": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/dynamic-weird-machine-programming-openai",
+            "content_html": "## Summary & Key Takeaways\n\n- OpenAI demonstrated the use of GPT-6 Cyber for low-level software vulnerability analysis.\n- Applied dynamic weird machine programming techniques against an NGINX HTTP/2 flaw.\n- Results suggest certain memory corruption flaws are more reliably exploitable via automated reasoning than previously assumed.\n\n## Our Commentary\n\nReading about language models dissecting obscure low-level exploit primitives hits differently. We are well past simple code completion. Watching agents navigate memory state manipulation feels both fascinating and deeply unnerving.\n\nOriginal Link: https://openai.com/index/dynamic-weird-machine-programming",
+            "url": "https://digestweb.dev/articles/2026-12-15/dynamic-weird-machine-programming-openai",
+            "title": "OpenAI Explores Dynamic Weird Machine Programming with GPT-6",
+            "summary": "Researchers used GPT-6 Cyber to analyze NGINX HTTP/2 vulnerabilities via dynamic weird machine programming.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&amp;h=900&amp;fit=fill",
             "date_modified": "2026-12-15T00:00:00.000Z"
         },
         {
@@ -68,12 +134,63 @@
             "date_modified": "2026-12-15T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-15/fly-sprites-sandboxed-code-execution-datasette-agent",
+            "content_html": "## Summary & Key Takeaways\n\n- Integrates Fly.io Sprites 2.0 with Datasette Agent for secure containerized sandboxing.\n- Allows autonomous agents to execute arbitrary data cleanup and processing scripts safely.\n- Establishes a modular abstraction layer via `datasette-agent-sandbox` to swap backends easily.\n\n## Our Commentary\n\nLetting an LLM run arbitrary code blocks always feels like walking a tightrope over a volcano. Having lightweight, fast-spinning micro-sandboxes like Fly Sprites makes executing agent-generated scripts feel significantly less terrifying.\n\nOriginal Link: https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+            "url": "https://digestweb.dev/articles/2026-12-15/fly-sprites-sandboxed-code-execution-datasette-agent",
+            "title": "Using Fly Sprites for Sandboxed Code Execution in Datasette Agent",
+            "summary": "A look at how Fly.io's Sprites 2.0 powers safe, isolated Python execution environments for AI data assistants.",
+            "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-15/frame-sizing-css-property",
             "content_html": "## Summary & Key Takeaways\n\n- Explains the frame-sizing CSS property for iframes.\n- Automatically adjusts horizontal or vertical iframe dimensions to match the embedded document.\n\n## Our Commentary\n\nIframes sizing themselves automatically feels like a minor quality-of-life miracle that we've wanted for a decade. It's wonderful seeing these awkward layout quirks finally get native CSS solutions.\n\nOriginal Link: https://css-tricks.com/almanac/properties/f/frame-sizing/",
             "url": "https://digestweb.dev/articles/2026-12-15/frame-sizing-css-property",
             "title": "The frame-sizing CSS Property",
             "summary": "CSS-Tricks highlights the frame-sizing property for matching iframe dimensions to embedded content.",
             "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/github-copilot-fusion-energy-efficiency",
+            "content_html": "## Summary & Key Takeaways\n\n- GitHub and Microsoft's AI for Good Lab analyzed energy consumption for coding agents.\n- Copilot Fusion used 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\n- Highlights the growing need to measure the computational overhead of automated software engineering tools.\n\n## Our Commentary\n\nWe rarely talk about the raw power draw of background coding agents. Watching thousands of autonomous loops spin up overnight adds up fast. Efficiency benchmarks like this are going to matter a whole lot more soon.\n\nOriginal Link: https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+            "url": "https://digestweb.dev/articles/2026-12-15/github-copilot-fusion-energy-efficiency",
+            "title": "GitHub Copilot Fusion Cuts Energy Usage on Terminal-Bench",
+            "summary": "A new joint analysis shows GitHub Copilot Fusion significantly reducing energy consumption during complex coding agent tasks.",
+            "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/how-do-i-stop-getting-dumber",
+            "content_html": "## Summary & Key Takeaways\n\n- Emphasizes the career benefits of learning lower layers of the technical stack.\n- Notes that understanding foundational mechanics helps solve complex optimization problems.\n- Suggests using AI tools thoughtfully as interactive explainers to accelerate skill acquisition.\n- Recommends tackling unfamiliar challenges outside your comfort zone to stay grounded.\n\n## Our Commentary\n\nIt's dangerously easy to coast on high-level abstractions until you hit a wall where magic turns into mystery. Digging into the lower layers of the stack—or taking up something you're outright terrible at—is the ultimate antidote to professional burnout.\n\nOriginal Link: https://simonwillison.net/2026/Dec/15/hn-50906511/",
+            "url": "https://digestweb.dev/articles/2026-12-15/how-do-i-stop-getting-dumber",
+            "title": "How Do I Stop Getting Dumber? Lessons on Stack Depth and AI",
+            "summary": "Reflections on keeping curiosity alive by studying lower-level abstractions, leveraging AI for learning, and embracing uncomfortable hobbies.",
+            "image": "https://picsum.photos/id/297/800/450",
+            "date_modified": "2026-12-15T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/nuxt-5-0-0-alpha-0-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Nuxt 5.0.0-alpha.0 is now available for early adopter testing.\n- Introduces a decoupled approach where Nitro v3 is installed as an optional peer dependency.\n- Removes a long list of deprecated options and legacy APIs.\n- Projects already running on Nuxt 4.7 with `compatibilityVersion: 5` require minimal migration effort.\n- Benchmarks show significant performance gains when pairing the framework with Nitro v3.\n\n## Our Commentary\n\nThere is something refreshing about a framework dropping heavy-handed default dependencies. Letting developers opt into Nitro v3 on their own terms makes total sense here. If your codebase is already clean, the upgrade path doesn't feel like a complete rewrite.\n\nOriginal Link: https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.0",
+            "url": "https://digestweb.dev/articles/2026-12-15/nuxt-5-0-0-alpha-0-released",
+            "title": "Nuxt 5.0.0-Alpha.0 Arrives With Decoupled Nitro v3 Support",
+            "summary": "The first alpha release of Nuxt 5 is now available for early testing, featuring optional Nitro v3 server integration and cleaner dependency management.",
+            "image": "https://opengraph.githubassets.com/6737670251f0b8769b86e647d4e9c2cf01ba3093a8e5b5ebc660c5d3bd59a5be/nuxt/nuxt/releases/tag/v5.0.0-alpha.0",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/nvidia-kumo-labs-tabular-language-prediction",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces a specialized tabular language prediction model from NVIDIA and Kumo-Labs.\n- Brings in-context learning capabilities traditionally reserved for text to structured tabular data.\n- Aims to streamline machine learning pipelines for traditional business data structures.\n\n## Our Commentary\n\nTabular data has always felt like an awkward fit for standard generative architectures. Giving models native in-context intuition for spreadsheets might finally bridge that annoying gap.\n\nOriginal Link: https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+            "url": "https://digestweb.dev/articles/2026-12-15/nvidia-kumo-labs-tabular-language-prediction",
+            "title": "NVIDIA Kumo-Labs Model Brings In-Context Learning to Tabular Data",
+            "summary": "A new language prediction model from NVIDIA and Kumo-Labs introduces native in-context learning workflows for tabular datasets.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
             "date_modified": "2026-12-15T00:00:00.000Z"
         },
         {
@@ -86,12 +203,30 @@
             "date_modified": "2026-12-15T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-15/robot-arm-simulation-jetson",
+            "content_html": "## Summary & Key Takeaways\n\n- Demonstrates physical robot arm control powered by simulation-trained policies.\n- Executes entirely locally on an accessible 8GB NVIDIA Jetson hardware module.\n- Highlights the decreasing barrier to entry for deploying edge robotics models.\n\n## Our Commentary\n\nThere is something wildly satisfying about seeing physical machinery twitch and respond to policies trained entirely inside a computer. Edge hardware keeps getting capable enough to make sci-fi desktop setups feel normal.\n\nOriginal Link: https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+            "url": "https://digestweb.dev/articles/2026-12-15/robot-arm-simulation-jetson",
+            "title": "Running Robot Arm Control Locally on an 8GB Jetson",
+            "summary": "A lightweight setup demonstrates a physical robot arm controlled by skills learned entirely in simulation and run on edge hardware.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-15/rollup-v4-71-1",
             "content_html": "## Summary & Key Takeaways\n\n- Prevents accidental double-declarations from unused anonymous classes with side effects.\n- Retains unary plus on BigInt literals to correctly trigger TypeErrors.\n- Ensures AMD and SystemJS module IDs are properly escaped in generated code.\n\n## Our Commentary\n\nSmall bundler fixes keep the wheels turning without breaking a sweat. We appreciate the careful handling of edge cases like BigInt side effects, even if it's strictly routine maintenance.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v4.71.1",
             "url": "https://digestweb.dev/articles/2026-12-15/rollup-v4-71-1",
             "title": "Rollup v4.71.1",
             "summary": "Rollup v4.71.1 fixes double-declarations, BigInt side effects, and AMD module ID escaping.",
             "image": "https://opengraph.githubassets.com/d572dd00a6f2bb75d8fff840e377a06c11bd2ae947a4df2d23e3b1e55a523f87/rollup/rollup/releases/tag/v4.71.1",
+            "date_modified": "2026-12-15T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-15/the-judgement-bubble",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores how the falling cost of getting answers impacts decision-making.\n- Argues that evaluation, context, and responsibility anchor the value of human judgement.\n- Posits that abundant machine intelligence makes human curation and final accountability even scarcer.\n\n## Our Commentary\n\nIt's easy to drown in generated outputs when answers cost virtually nothing. The real bottleneck has shifted entirely toward knowing what questions are worth asking in the first place.\n\nOriginal Link: https://openai.com/index/the-judgement-bubble",
+            "url": "https://digestweb.dev/articles/2026-12-15/the-judgement-bubble",
+            "title": "The Judgement Bubble: Why Human Choice Still Matters",
+            "summary": "An essay examining the economics of taking advice and the enduring necessity of human judgement alongside superintelligent AI.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&amp;h=900&amp;fit=fill",
             "date_modified": "2026-12-15T00:00:00.000Z"
         },
         {
