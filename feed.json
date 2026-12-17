@@ -11,6 +11,15 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Requires Node.js 22.22.0 or higher due to bundled chokidar updates.\n- TypeScript users must install @types/node as types now reference Node's Buffer.\n- Manual chunks no longer automatically absorb full transitive dependency subtrees.\n- Import attributes are now strictly part of module identity, removing previous warnings.\n- The output.importAttributesKey option now defaults to \"with\" instead of \"assert\".\n\n## Our Commentary\n\nMajor bundler bumps always give me a mild sense of dread, but cleaning up import attributes and chunk handling makes sense. I'm just tired of updating Node versions every time a dependency decides to move forward. At least it's finally happening.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v5.0.0",
+            "url": "https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released",
+            "title": "Rollup v5.0.0 Released",
+            "summary": "Rollup 5 lands with bumped Node.js requirements, breaking changes to manual chunks, and default shifts for import attributes.",
+            "image": "https://opengraph.githubassets.com/50647cb919e93165a7558ec7a969043b96e1057b5f6fbd07dd48b98203fb5497/rollup/rollup/releases/tag/v5.0.0",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0",
             "content_html": "## Summary & Key Takeaways\n\n- TanStack Hotkeys 1.0 is officially released.\n- Focuses on type-safe hotkey management for web applications.\n- Built with accessibility in mind for keyboard-driven interactions.\n\n## Our Commentary\n\nWe love seeing the TanStack ecosystem slowly expand into every utility we use daily. Keyboard navigation is one of those things developers constantly hack together badly, so having a robust, type-safe primitive makes absolute sense.\n\nOriginal Link: https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
             "url": "https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0",
@@ -90,6 +99,18 @@
             "summary": "A step-by-step walkthrough on building and improving custom skills and workflows for GitHub Copilot using evaluations.",
             "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
             "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/neurips-2026-fast-ai-highlights",
+            "content_html": "## Summary & Key Takeaways\n\n- Highlights standout talks and papers from NeurIPS 2026.\n- Curated by the fast.ai team for practical relevance.\n\n## Our Commentary\n\nSifting through thousands of NeurIPS papers is exhausting. I'm always grateful when fast.ai cuts through the noise to show what actually matters without all the academic posturing.\n\nOriginal Link: https://www.fast.ai/posts/2026-12-17-neurips/",
+            "url": "https://digestweb.dev/articles/2026-12-16/neurips-2026-fast-ai-highlights",
+            "title": "NeurIPS 2026: Fast.ai Highlights and Papers",
+            "summary": "A curated look at standout talks and research papers from the massive NeurIPS 2026 conference.",
+            "image": "https://www.fast.ai/posts/2026-12-17-neurips/vallor-crowd-thumbnail.jpg",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "Jeremy Howard"
+            }
         },
         {
             "id": "https://digestweb.dev/articles/2026-12-16/overshooting-1-0-in-linear-easing",

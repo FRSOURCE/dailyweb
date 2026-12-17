@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-17T06:55:06.122Z</updated>
+    <updated>2026-12-17T14:01:27.590Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,27 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Rollup v5.0.0 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released</id>
+        <link href="https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/50647cb919e93165a7558ec7a969043b96e1057b5f6fbd07dd48b98203fb5497/rollup/rollup/releases/tag/v5.0.0" type="image/0"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Rollup 5 lands with bumped Node.js requirements, breaking changes to manual chunks, and default shifts for import attributes.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Requires Node.js 22.22.0 or higher due to bundled chokidar updates.
+- TypeScript users must install @types/node as types now reference Node's Buffer.
+- Manual chunks no longer automatically absorb full transitive dependency subtrees.
+- Import attributes are now strictly part of module identity, removing previous warnings.
+- The output.importAttributesKey option now defaults to "with" instead of "assert".
+
+## Our Commentary
+
+Major bundler bumps always give me a mild sense of dread, but cleaning up import attributes and chunk handling makes sense. I'm just tired of updating Node versions every time a dependency decides to move forward. At least it's finally happening.
+
+Original Link: https://github.com/rollup/rollup/releases/tag/v5.0.0]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Announcing TanStack Hotkeys 1.0]]></title>
         <id>https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0</id>
@@ -174,6 +195,27 @@ Original Link: https://deepmind.google/blog/advancing-frontier-cyber-defense-wit
 Everyone is trying to vibe-code these days, but actually building rigorous evals to see if your AI tooling is helping or hurting is the part everyone ignores. Glad to see some process injected into the chaos.
 
 Original Link: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NeurIPS 2026: Fast.ai Highlights and Papers]]></title>
+        <id>https://digestweb.dev/articles/2026-12-16/neurips-2026-fast-ai-highlights</id>
+        <link href="https://digestweb.dev/articles/2026-12-16/neurips-2026-fast-ai-highlights"/>
+        <link rel="enclosure" href="https://www.fast.ai/posts/2026-12-17-neurips/vallor-crowd-thumbnail.jpg" type="image/jpg"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A curated look at standout talks and research papers from the massive NeurIPS 2026 conference.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Highlights standout talks and papers from NeurIPS 2026.
+- Curated by the fast.ai team for practical relevance.
+
+## Our Commentary
+
+Sifting through thousands of NeurIPS papers is exhausting. I'm always grateful when fast.ai cuts through the noise to show what actually matters without all the academic posturing.
+
+Original Link: https://www.fast.ai/posts/2026-12-17-neurips/]]></content>
+        <author>
+            <name>Jeremy Howard</name>
+        </author>
     </entry>
     <entry>
         <title type="html"><![CDATA[Overshooting 1.0 in linear() for Fun and Profit]]></title>

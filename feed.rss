@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Thu, 17 Dec 2026 06:55:06 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:01:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,27 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Rollup v5.0.0 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Rollup 5 lands with bumped Node.js requirements, breaking changes to manual chunks, and default shifts for import attributes.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Requires Node.js 22.22.0 or higher due to bundled chokidar updates.
+- TypeScript users must install @types/node as types now reference Node's Buffer.
+- Manual chunks no longer automatically absorb full transitive dependency subtrees.
+- Import attributes are now strictly part of module identity, removing previous warnings.
+- The output.importAttributesKey option now defaults to "with" instead of "assert".
+
+## Our Commentary
+
+Major bundler bumps always give me a mild sense of dread, but cleaning up import attributes and chunk handling makes sense. I'm just tired of updating Node versions every time a dependency decides to move forward. At least it's finally happening.
+
+Original Link: https://github.com/rollup/rollup/releases/tag/v5.0.0]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/50647cb919e93165a7558ec7a969043b96e1057b5f6fbd07dd48b98203fb5497/rollup/rollup/releases/tag/v5.0.0" length="0" type="image/0"/>
+        </item>
         <item>
             <title><![CDATA[Announcing TanStack Hotkeys 1.0]]></title>
             <link>https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0</link>
@@ -169,6 +190,25 @@ Everyone is trying to vibe-code these days, but actually building rigorous evals
 
 Original Link: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/]]></content:encoded>
             <enclosure url="https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[NeurIPS 2026: Fast.ai Highlights and Papers]]></title>
+            <link>https://digestweb.dev/articles/2026-12-16/neurips-2026-fast-ai-highlights</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-16/neurips-2026-fast-ai-highlights</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A curated look at standout talks and research papers from the massive NeurIPS 2026 conference.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Highlights standout talks and papers from NeurIPS 2026.
+- Curated by the fast.ai team for practical relevance.
+
+## Our Commentary
+
+Sifting through thousands of NeurIPS papers is exhausting. I'm always grateful when fast.ai cuts through the noise to show what actually matters without all the academic posturing.
+
+Original Link: https://www.fast.ai/posts/2026-12-17-neurips/]]></content:encoded>
+            <author>Jeremy Howard</author>
+            <enclosure url="https://www.fast.ai/posts/2026-12-17-neurips/vallor-crowd-thumbnail.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Overshooting 1.0 in linear() for Fun and Profit]]></title>
