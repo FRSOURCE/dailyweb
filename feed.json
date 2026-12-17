@@ -11,12 +11,138 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0",
+            "content_html": "## Summary & Key Takeaways\n\n- TanStack Hotkeys 1.0 is officially released.\n- Focuses on type-safe hotkey management for web applications.\n- Built with accessibility in mind for keyboard-driven interactions.\n\n## Our Commentary\n\nWe love seeing the TanStack ecosystem slowly expand into every utility we use daily. Keyboard navigation is one of those things developers constantly hack together badly, so having a robust, type-safe primitive makes absolute sense.\n\nOriginal Link: https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+            "url": "https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0",
+            "title": "Announcing TanStack Hotkeys 1.0",
+            "summary": "TanStack has released version 1.0 of its type-safe and accessibility-focused hotkeys library for the web.",
+            "image": "https://media.tanstack.com/blog/tanstack-hotkeys-1-0/v30-title-poster.jpg",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/building-3d-chess-game-threejs-webgpu",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores building a stylized 3D chess game in the browser.\n- Utilizes Three.js and WebGPU capabilities.\n- Covers toon shading, grass geometry, animated piece captures, and a built-in AI opponent.\n\n## Our Commentary\n\nWebGPU is finally enabling browser experiences that look like actual native desktop indie games without melting your laptop fan instantly.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+            "url": "https://digestweb.dev/articles/2026-12-16/building-3d-chess-game-threejs-webgpu",
+            "title": "Building a 3D Chess Game with Three.js and WebGPU",
+            "summary": "An in-depth look at building 'Little Kingdom Chess' using Three.js and WebGPU with custom toon outlines and animations.",
+            "image": "https://picsum.photos/id/976/800/450",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-16/datasette-1-0a49-release",
             "content_html": "## Summary & Key Takeaways\n\n- Datasette 1.0a49 introduces automated column extraction to separate tables via foreign keys.\n- Adds a built-in API explorer for testing queries directly in the browser.\n- Implements a permission-tracking system to record and debug the last 200 checks.\n- Introduces `request_permission_checks()` hooks for custom plugin auditing.\n\n## Our Commentary\n\nSimon Willison's iterative release cadence is a masterclass in building developer tools in public. Column extraction alone solves so many messy SQLite normalization headaches without forcing you to write tedious migration scripts.\n\nOriginal Link: https://simonwillison.net/2026/Dec/16/datasette/",
             "url": "https://digestweb.dev/articles/2026-12-16/datasette-1-0a49-release",
             "title": "Datasette 1.0a49 Adds Column Extraction and Permission Debugging",
             "summary": "The latest alpha release of Datasette introduces data extraction workflows, an updated API explorer, and granular permission tracing.",
             "image": "https://picsum.photos/id/423/800/450",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/datasette-enrichments-0-7-a0",
+            "content_html": "## Summary & Key Takeaways\n\n- Upgrades enrichment flows to use modern modal dialogs.\n- Integrates directly with Datasette Agent for form pre-population.\n- Aligns with recent architectural updates in Datasette core.\n\n## Our Commentary\n\nClean plugin updates that leverage core design system primitives make extension ecosystems so much more pleasant to maintain.\n\nOriginal Link: https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+            "url": "https://digestweb.dev/articles/2026-12-16/datasette-enrichments-0-7-a0",
+            "title": "datasette-enrichments 0.7a0 Released",
+            "summary": "A pre-release of datasette-enrichments bringing modernized modal UI designs and native Datasette Agent integration.",
+            "image": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/datasette-enrichments-agent-support",
+            "content_html": "## Summary & Key Takeaways\n\n- Part of Simon Willison's Datasette Advent calendar series.\n- Adds agent support to pre-populate and suggest data enrichments.\n- Migrates the interface to a cleaner modal layout matching core design patterns.\n\n## Our Commentary\n\nUsing an LLM agent to wire up regex extractions or geocoding directly inside a local database tool feels like the exact right scale for AI integration.\n\nOriginal Link: https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+            "url": "https://digestweb.dev/articles/2026-12-16/datasette-enrichments-agent-support",
+            "title": "Datasette Enrichments Gain Agent Support",
+            "summary": "The latest Datasette Enrichments update integrates with Datasette Agent to automatically suggest and configure row transformations.",
+            "image": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/google-deepmind-gemini-live-1-and-duplex-1",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces Gemini Live 1 and Gemini Live Duplex 1.\n- Focuses on advancing natural, low-latency conversational interactions.\n- Expands real-time audio understanding capabilities.\n\n## Our Commentary\n\nVoice interactions with LLMs are getting eerily frictionless. There is something profoundly strange about chatting with an invisible machine that responds with natural pauses and sighs faster than most humans do.\n\nOriginal Link: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "url": "https://digestweb.dev/articles/2026-12-16/google-deepmind-gemini-live-1-and-duplex-1",
+            "title": "Google DeepMind Announces Gemini Live 1 and Gemini Live Duplex 1",
+            "summary": "Google DeepMind pushes the frontier of natural, real-time voice conversations with new Gemini Live models.",
+            "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/google-deepmind-gemini-titanium-cyber-defense",
+            "content_html": "## Summary & Key Takeaways\n\n- Targets advanced cyber defense use cases.\n- Leverages frontier model capabilities for threat detection and response.\n\n## Our Commentary\n\nAnother day, another high-octane model name meant to reassure enterprise CISOs that the robots are guarding the perimeter.\n\nOriginal Link: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+            "url": "https://digestweb.dev/articles/2026-12-16/google-deepmind-gemini-titanium-cyber-defense",
+            "title": "Google DeepMind Introduces Gemini Titanium for Cyber Defense",
+            "summary": "Google DeepMind unveils Gemini Titanium to advance automated cyber defense capabilities.",
+            "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/how-to-use-evals-to-make-github-copilot-more-effective",
+            "content_html": "## Summary & Key Takeaways\n\n- Explains how to construct evaluation loops for coding assistants.\n- Focuses on fine-tuning day-to-day developer workflows with GitHub Copilot.\n- Highlights practical measurement strategies for AI outputs.\n\n## Our Commentary\n\nEveryone is trying to vibe-code these days, but actually building rigorous evals to see if your AI tooling is helping or hurting is the part everyone ignores. Glad to see some process injected into the chaos.\n\nOriginal Link: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+            "url": "https://digestweb.dev/articles/2026-12-16/how-to-use-evals-to-make-github-copilot-more-effective",
+            "title": "How to Use Evals to Make GitHub Copilot More Effective",
+            "summary": "A step-by-step walkthrough on building and improving custom skills and workflows for GitHub Copilot using evaluations.",
+            "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/overshooting-1-0-in-linear-easing",
+            "content_html": "## Summary & Key Takeaways\n\n- Demonstrates how to use values outside [0, 1] in CSS `linear()` easing.\n- Achieves spring-like and bouncy animations natively.\n- Offers high performance compared to traditional JavaScript animation loops.\n\n## Our Commentary\n\nPushing CSS timing functions past their normal boundaries is one of those clever math tricks that instantly makes web interfaces feel polished and tactile.\n\nOriginal Link: https://blog.master.dev/overshooting-linear/",
+            "url": "https://digestweb.dev/articles/2026-12-16/overshooting-1-0-in-linear-easing",
+            "title": "Overshooting 1.0 in linear() for Fun and Profit",
+            "summary": "Discover how values outside the 0 to 1 range in CSS linear() easing can create organic, springy UI movements.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12510",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/pnpm-12-30-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds `pnpm add --save-tool` to install packages as isolated command-line tools.\n- Allows static distribution of security patches through `configDependencies` in `pnpm-workspace.yaml`.\n- Hardens PowerShell command shims and Python interpreter lookups.\n- Requires explicit capabilities for permissions.\n\n## Our Commentary\n\nManaging binaries and tools inside a project has always felt a bit messy, so tying tools into dependencies with explicit isolation is a welcome ergonomics win.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v12.30.0",
+            "url": "https://digestweb.dev/articles/2026-12-16/pnpm-12-30-released",
+            "title": "pnpm 12.30 Released with Tooling and Patch Enhancements",
+            "summary": "The latest pnpm release introduces `pnpm add --save-tool`, config-driven security patches, and improved tool isolation.",
+            "image": "https://opengraph.githubassets.com/7923f69450074090450d97f9c40cad2b7d49f225f20e506d09a33abd45bab27e/pnpm/pnpm/releases/tag/v12.30.0",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/pnpr-0-1-0-alpha-24-updates",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds `immutableTarballs: true` for npm upstreams.\n- Registry clock now enforces publish times to prevent backdating past minimum release ages.\n- Fixes native binary execution on Windows without Visual C++ Redistributable dependencies.\n\n## Our Commentary\n\nRegistry-level security hardening is usually tedious plumbing work, but it keeps the entire package ecosystem from falling apart at the seams.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.24",
+            "url": "https://digestweb.dev/articles/2026-12-16/pnpr-0-1-0-alpha-24-updates",
+            "title": "pnpr 0.1.0-alpha.24 Updates Registry Proxy and Security",
+            "summary": "The latest alpha of pnpr brings immutable tarballs, registry-enforced publish times, and Windows compatibility fixes.",
+            "image": "https://opengraph.githubassets.com/c72e08d853a8813fd4cf3ad979cbc8bf88bbe69ffedc1289ffc3cbb1f3d49261/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.24",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/remixable-scrollytelling-css-animation-timelines",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores building scrollytelling features purely with CSS.\n- Utilizes scroll-linked animation timelines.\n- Provides a flexible, component-driven approach without heavy JavaScript libraries.\n\n## Our Commentary\n\nIt is genuinely wild how much complex scroll choreography we can hand over to native CSS engines now without writing brittle JavaScript intersection observers.\n\nOriginal Link: https://css-tricks.com/scrollytelling-css-animation-timelines/",
+            "url": "https://digestweb.dev/articles/2026-12-16/remixable-scrollytelling-css-animation-timelines",
+            "title": "Remixable Scrollytelling with CSS Animation Timelines",
+            "summary": "Learn how to build modular, customizable scrollytelling experiences using native CSS animation timelines.",
+            "image": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/vitest-5-2-0-beta-3-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds experimental `random.draw` utility.\n- Speeds up browser framework package detection.\n- Improves worker recycling logic and CLI argument validation.\n\n## Our Commentary\n\nVitest just keeps quietly shipping performance wins while we're all distracted by shiny new UI frameworks.\n\nOriginal Link: https://github.com/vitest-dev/vitest/releases/tag/v5.2.0-beta.3",
+            "url": "https://digestweb.dev/articles/2026-12-16/vitest-5-2-0-beta-3-released",
+            "title": "Vitest 5.2.0-beta.3 Brings Experimental Features and Speedups",
+            "summary": "The latest Vitest beta adds random test drawing utilities, faster browser package detection, and various bug fixes.",
+            "image": "https://opengraph.githubassets.com/73892995955c285a1617316ca28f25f88be383a777f7f5cd91e07e143e264533/vitest-dev/vitest/releases/tag/v5.2.0-beta.3",
+            "date_modified": "2026-12-16T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-16/xkcd-3338-internet-friends",
+            "content_html": "## Summary & Key Takeaways\n\n- Highlights web comic commentary on generative AI and internet culture.\n\n## Our Commentary\n\nRequired reading for anyone spending too much time arguing with language models on the internet.\n\nOriginal Link: https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+            "url": "https://digestweb.dev/articles/2026-12-16/xkcd-3338-internet-friends",
+            "title": "xkcd 3338: Internet Friends",
+            "summary": "A new xkcd comic strip exploring themes around internet history, AI, and digital companionship.",
+            "image": "https://picsum.photos/id/427/800/450",
             "date_modified": "2026-12-16T00:00:00.000Z",
             "author": {
                 "name": "Simon Willison"
