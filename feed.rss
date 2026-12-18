@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Fri, 18 Dec 2026 06:17:03 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 13:41:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,88 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe]]></title>
+            <link>https://digestweb.dev/articles/2026-12-18/arabic-asr-nvidia-nemotron-35</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-18/arabic-asr-nvidia-nemotron-35</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An exploration into why prompt language matters when using NVIDIA's Nemotron for Arabic automatic speech recognition.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores prompt language impact on NVIDIA Nemotron 3.5 Transcribe.
+- Focuses on Arabic automatic speech recognition tasks.
+- Highlights nuances in model behavior based on input prompts.
+
+## Our Commentary
+
+Prompt tuning for audio models is endlessly fascinating and deeply exhausting. Every time we think we've locked down a workflow, a new model drops that needs its hand held in a slightly different dialect.
+
+Original Link: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts]]></content:encoded>
+            <enclosure url="https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Designers as Deconstructors in the Age of AI]]></title>
+            <link>https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Hang Xu on how AI design tools force creators to start broad and complex, shifting the designer's role to pruning.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Traditional product design starts small and scales up.
+- AI design tools generate sprawling, complex outputs immediately.
+- Designers now spend their time pruning and removing features.
+- The core role flips from builder to deconstructor.
+
+## Our Commentary
+
+I genuinely don't know how to feel about this inversion. We spent decades learning how to scaffold products from scratch, and now the skill is learning how to brutally slaughter a massive ocean of generated garbage.
+
+Original Link: https://simonwillison.net/2026/Dec/18/hang-xu/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/864/800/450" length="0" type="image//id/864/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[The Literary Industry Is Destroying Its Own Credibility]]></title>
+            <link>https://digestweb.dev/articles/2026-12-18/literary-industry-destroying-credibility</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-18/literary-industry-destroying-credibility</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Gilad Edelman on how AI-generated writing hurts honest authors, trusting readers, and publishing institutions.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Honest writers lose opportunities to hollow AI-generated text.
+- Readers face a flood of polished slop masquerading as literature.
+- Publishing gatekeepers risk losing reader trust permanently.
+- The heavy emotional cost of writing is undermined by instant generation.
+
+## Our Commentary
+
+There's a heavy sadness to watching entire industries flood themselves with synthetic noise. Once the trust in the gatekeepers breaks, you can't just patch it with a new content moderation guideline.
+
+Original Link: https://simonwillison.net/2026/Dec/18/gilad-edelman/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/244/800/450" length="0" type="image//id/244/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[llm-openai-via-codex 0.1a1 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-18/llm-openai-via-codex-01a1</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-18/llm-openai-via-codex-01a1</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison updates his LLM plugin for compatibility with OpenAI Codex/ChatGPT subscription sessions.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Released version 0.1a1 of the LLM OpenAI Codex plugin.
+- Fixed compatibility issues with recent LLM package releases.
+- Connects to existing ChatGPT sessions for model access.
+- Billing ties directly into current user subscriptions.
+
+## Our Commentary
+
+A handy little fix if you live inside Simon's CLI ecosystem. Anything that patches together local tools and active subscriptions without forcing extra API keys is a win in my book.
+
+Original Link: https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/351/800/450" length="0" type="image//id/351/800/450"/>
+        </item>
         <item>
             <title><![CDATA[Playwright v1.66.1 Updates Browser Binaries]]></title>
             <link>https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released</link>

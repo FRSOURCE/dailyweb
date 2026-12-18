@@ -11,6 +11,51 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-18/arabic-asr-nvidia-nemotron-35",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores prompt language impact on NVIDIA Nemotron 3.5 Transcribe.\n- Focuses on Arabic automatic speech recognition tasks.\n- Highlights nuances in model behavior based on input prompts.\n\n## Our Commentary\n\nPrompt tuning for audio models is endlessly fascinating and deeply exhausting. Every time we think we've locked down a workflow, a new model drops that needs its hand held in a slightly different dialect.\n\nOriginal Link: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+            "url": "https://digestweb.dev/articles/2026-12-18/arabic-asr-nvidia-nemotron-35",
+            "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe",
+            "summary": "An exploration into why prompt language matters when using NVIDIA's Nemotron for Arabic automatic speech recognition.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools",
+            "content_html": "## Summary & Key Takeaways\n\n- Traditional product design starts small and scales up.\n- AI design tools generate sprawling, complex outputs immediately.\n- Designers now spend their time pruning and removing features.\n- The core role flips from builder to deconstructor.\n\n## Our Commentary\n\nI genuinely don't know how to feel about this inversion. We spent decades learning how to scaffold products from scratch, and now the skill is learning how to brutally slaughter a massive ocean of generated garbage.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/hang-xu/",
+            "url": "https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools",
+            "title": "Designers as Deconstructors in the Age of AI",
+            "summary": "Hang Xu on how AI design tools force creators to start broad and complex, shifting the designer's role to pruning.",
+            "image": "https://picsum.photos/id/864/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/literary-industry-destroying-credibility",
+            "content_html": "## Summary & Key Takeaways\n\n- Honest writers lose opportunities to hollow AI-generated text.\n- Readers face a flood of polished slop masquerading as literature.\n- Publishing gatekeepers risk losing reader trust permanently.\n- The heavy emotional cost of writing is undermined by instant generation.\n\n## Our Commentary\n\nThere's a heavy sadness to watching entire industries flood themselves with synthetic noise. Once the trust in the gatekeepers breaks, you can't just patch it with a new content moderation guideline.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+            "url": "https://digestweb.dev/articles/2026-12-18/literary-industry-destroying-credibility",
+            "title": "The Literary Industry Is Destroying Its Own Credibility",
+            "summary": "Gilad Edelman on how AI-generated writing hurts honest authors, trusting readers, and publishing institutions.",
+            "image": "https://picsum.photos/id/244/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/llm-openai-via-codex-01a1",
+            "content_html": "## Summary & Key Takeaways\n\n- Released version 0.1a1 of the LLM OpenAI Codex plugin.\n- Fixed compatibility issues with recent LLM package releases.\n- Connects to existing ChatGPT sessions for model access.\n- Billing ties directly into current user subscriptions.\n\n## Our Commentary\n\nA handy little fix if you live inside Simon's CLI ecosystem. Anything that patches together local tools and active subscriptions without forcing extra API keys is a win in my book.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+            "url": "https://digestweb.dev/articles/2026-12-18/llm-openai-via-codex-01a1",
+            "title": "llm-openai-via-codex 0.1a1 Released",
+            "summary": "Simon Willison updates his LLM plugin for compatibility with OpenAI Codex/ChatGPT subscription sessions.",
+            "image": "https://picsum.photos/id/351/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released",
             "content_html": "## Summary & Key Takeaways\n\nUpdates Chromium, Firefox, and WebKit to newer upstream builds.,Fixes WebKit locale matching issues on macOS.,Removes legacy Firefox utility escape hatches.\n\n## Our Commentary\n\nKeeping end-to-end testing environments fresh before everyone logs off for the holidays.\n\nOriginal Link: https://github.com/microsoft/playwright/releases/tag/v1.66.1",
             "url": "https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released",
