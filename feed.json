@@ -11,6 +11,153 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released",
+            "content_html": "## Summary & Key Takeaways\n\nUpdates Chromium, Firefox, and WebKit to newer upstream builds.,Fixes WebKit locale matching issues on macOS.,Removes legacy Firefox utility escape hatches.\n\n## Our Commentary\n\nKeeping end-to-end testing environments fresh before everyone logs off for the holidays.\n\nOriginal Link: https://github.com/microsoft/playwright/releases/tag/v1.66.1",
+            "url": "https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released",
+            "title": "Playwright v1.66.1 Updates Browser Binaries",
+            "summary": "Playwright 1.66.1 rolls out minor bug fixes and browser driver updates for Chromium, Firefox, and WebKit.",
+            "image": "https://opengraph.githubassets.com/25d92c641078d386fee6744f5cd7fb0ee5091308bc61a45b38f10a04e7f0aaae/microsoft/playwright/releases/tag/v1.66.1",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/safari-27-3-frontend-masters-overview",
+            "content_html": "## Summary & Key Takeaways\n\nCovers top additions in the Safari 27.3 release cycle.,Highlights user controls that force dark mode onto sites lacking native dark themes.,Summarizes end-of-year web platform improvements for macOS.\n\n## Our Commentary\n\nForcing dark mode on websites that don't support it is an aggressive user-power move, and honestly, we are completely here for it.\n\nOriginal Link: https://blog.master.dev/safari-27-3/",
+            "url": "https://digestweb.dev/articles/2026-12-18/safari-27-3-frontend-masters-overview",
+            "title": "Safari 27.3 Ships Forced Dark Mode and Engine Upgrades",
+            "summary": "Frontend Masters highlights standout features in Safari 27.3, including user-controlled forced dark mode for unstyled websites.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12527",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/accessibility-debt-of-vibe-coding-smashing-magazine",
+            "content_html": "## Summary & Key Takeaways\n\nExplores how rapid AI generation frequently reproduces brittle, inaccessible UI patterns.,Highlights the limitations of automated accessibility testing tools in catching context-dependent failures.,Provides strategies for integrating rigorous accessibility checks back into modern agentic workflows.\n\n## Our Commentary\n\nWhen you prompt an LLM to build a shiny component in three seconds, it gives you pretty CSS and completely ignores semantic HTML and keyboard navigation. We are accumulating mountains of invisible accessibility debt, and cleaning it up later is going to hurt.\n\nOriginal Link: https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+            "url": "https://digestweb.dev/articles/2026-12-17/accessibility-debt-of-vibe-coding-smashing-magazine",
+            "title": "The Accessibility Debt of Vibe Coding",
+            "summary": "Smashing Magazine examines how rapid AI-driven coding introduces hidden accessibility flaws and how developers can clean up the debt.",
+            "image": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/adding-segmentation-to-vllm-for-molmo-3",
+            "content_html": "## Summary & Key Takeaways\n\nIntegrates new vision-language capabilities into the vLLM serving framework.,Supports segmentation and pointing tasks for the Molmo 3 model family.,Improves inference throughput for spatial AI models.\n\n## Our Commentary\n\nVision models getting native pointing and segmentation inside standard inference servers makes building spatial UI tools much less painful.\n\nOriginal Link: https://huggingface.co/blog/allenai/molmo3-vllm",
+            "url": "https://digestweb.dev/articles/2026-12-17/adding-segmentation-to-vllm-for-molmo-3",
+            "title": "Adding Segmentation and Pointing to vLLM for Molmo 3",
+            "summary": "Hugging Face covers integrating segmentation and text-free pointing capabilities into vLLM for Molmo 3.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/anthropic-microsoft-lobbying-against-open-models-trace-bill",
+            "content_html": "## Summary & Key Takeaways\n\nExamines how open-weights models threaten the economic moats of closed AI providers.,Analyzes emerging regulatory efforts, including the drafted TRACE bill in the US.,Discusses the shifting dynamics between enterprise compliance demands and open-source AI freedom.\n\n## Our Commentary\n\nThere's nothing quite like watching corporate players wrap themselves in safety compliance flags the exact second open-weights models start matching their proprietary performance numbers.\n\nOriginal Link: https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+            "url": "https://digestweb.dev/articles/2026-12-17/anthropic-microsoft-lobbying-against-open-models-trace-bill",
+            "title": "Are Anthropic and Microsoft Lobbying to Kill Open-Weights AI Models?",
+            "summary": "The Pragmatic Engineer looks into industry lobbying, proposed legislation like the TRACE bill, and how closed AI vendors view open models.",
+            "image": "https://picsum.photos/id/201/800/450",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "author": {
+                "name": "Gergely Orosz"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/codrops-new-on-the-creative-web-december",
+            "content_html": "## Summary & Key Takeaways\n\nHighlights new additions to the Codrops Discover section.,Features interactive UI effects like text selections that catch fire.,Includes experimental browser games and emerging design systems.\n\n## Our Commentary\n\nA fun little mood board of creative web experiments to remind us that the browser can still be a canvas instead of just a glorified document viewer.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/",
+            "url": "https://digestweb.dev/articles/2026-12-17/codrops-new-on-the-creative-web-december",
+            "title": "Codrops Roundup: Browser Games and Fiery Text Effects",
+            "summary": "A curated collection of creative web finds, featuring interactive text selections, browser games, and AI design systems.",
+            "image": "https://picsum.photos/id/179/800/450",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/datasette-enrichments-re2-0-2a0-released",
+            "content_html": "## Summary & Key Takeaways\n\nRuns Google's re2 regular expression transformations against SQLite data.,Adds WebAssembly support via re2-pyodide for client-side execution in Datasette Lite.,Includes integration hints and preview capabilities for Datasette Agent workflows.\n\n## Our Commentary\n\nBringing fast, safe regular expression processing into browser-based SQLite instances via WebAssembly opens up some remarkably snappy local-first data wrangling.\n\nOriginal Link: https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+            "url": "https://digestweb.dev/articles/2026-12-17/datasette-enrichments-re2-0-2a0-released",
+            "title": "datasette-enrichments-re2 0.2a0 Brings RegEx to SQLite",
+            "summary": "New alpha release of the Datasette re2 enrichment plugin supports WebAssembly via Pyodide and Datasette Agent hints.",
+            "image": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/datasette-paper-collaborative-markdown-plugin",
+            "content_html": "## Summary & Key Takeaways\n\nAlex Garcia presents Datasette Paper as part of the Datasette Advent calendar series.,Allows multiple authors to collaboratively edit markdown documents within Datasette.,Supports embedding live SQLite tables, custom SQL queries, and Leaflet map views via slash commands.\n\n## Our Commentary\n\nMerging collaborative document editing directly with live database views is such a clever workflow hack. It turns a static database explorer into a living notebook.\n\nOriginal Link: https://simonwillison.net/2026/Dec/17/datasette-paper/",
+            "url": "https://digestweb.dev/articles/2026-12-17/datasette-paper-collaborative-markdown-plugin",
+            "title": "Datasette Paper Brings Collaborative Markdown to SQLite",
+            "summary": "Alex Garcia demos Datasette Paper, a plugin enabling real-time collaborative markdown editing and SQL widget embedding inside Datasette.",
+            "image": "https://img.youtube.com/vi/tebWPfpDiNA/maxresdefault.jpg",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/designing-mittel-grotesk-variable-font-with-ai",
+            "content_html": "## Summary & Key Takeaways\n\nExplores the workflow of turning hand-drawn signage letters into a functional variable font.,Uses design tokens and AI agents to assist in the generation pipeline.,Published on Codrops as part of creative web typography experiments.\n\n## Our Commentary\n\nTypography meets modern tooling. It's wild watching generative pipelines creep into type design, though there's still no substitute for human kerning adjustments.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
+            "url": "https://digestweb.dev/articles/2026-12-17/designing-mittel-grotesk-variable-font-with-ai",
+            "title": "Designing Mittel Grotesk Variable Font with AI Assistance",
+            "summary": "A deep dive into creating a signage-inspired variable font using hand-drawn tokens and AI agents.",
+            "image": "https://picsum.photos/id/887/800/450",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/fine-tuning-nvidia-nemotron-for-agent-handoffs",
+            "content_html": "## Summary & Key Takeaways\n\nDetails fine-tuning workflows for NVIDIA Nemotron 3.5.,Focuses on optimizing decision-making logic for passing context between different AI agents.,Addresses multi-agent architecture bottlenecks.\n\n## Our Commentary\n\nMulti-agent systems love passing the baton, but getting them to hand off context cleanly without hallucinating the parameters is an ongoing engineering headache.\n\nOriginal Link: https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+            "url": "https://digestweb.dev/articles/2026-12-17/fine-tuning-nvidia-nemotron-for-agent-handoffs",
+            "title": "Fine-Tuning NVIDIA Nemotron for Agent Model Handoffs",
+            "summary": "Learn how to fine-tune NVIDIA Nemotron 3.5 to cleanly manage model handoffs inside multi-agent systems.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/github-copilot-fusion-model-routing-insights",
+            "content_html": "## Summary & Key Takeaways\n\nExplains the mechanics behind GitHub Copilot Fusion's dynamic model selection.,Discusses strategies for fine-tuning automated code review processes.,Addresses developer concerns regarding predictable token usage and cost management.\n\n## Our Commentary\n\nMulti-model routing is becoming table stakes for enterprise coding assistants. Nobody wants to pay top-dollar frontier prices for a model that's just writing a basic unit test.\n\nOriginal Link: https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+            "url": "https://digestweb.dev/articles/2026-12-17/github-copilot-fusion-model-routing-insights",
+            "title": "Inside GitHub Copilot Fusion's Model Routing Logic",
+            "summary": "GitHub breaks down how Copilot Fusion selects models, manages fine-tuned code reviews, and handles cost predictability.",
+            "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/granite-switch-4-1-2-frontier-model-augmentation",
+            "content_html": "## Summary & Key Takeaways\n\nIntroduces Granite Switch 4.1.2 for routing and augmenting frontier AI models.,Designed to improve cost-to-performance efficiency in production pipelines.\n\n## Our Commentary\n\nAnother open-weights entry attempting to make enterprise model orchestration more modular.\n\nOriginal Link: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+            "url": "https://digestweb.dev/articles/2026-12-17/granite-switch-4-1-2-frontier-model-augmentation",
+            "title": "IBM Releases Granite Switch 4.1.2 for Model Augmentation",
+            "summary": "IBM's Granite Switch 4.1.2 aims to augment frontier models with specialized routing and switching capabilities.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/nodejs-v26-15-1-lts-released",
+            "content_html": "## Summary & Key Takeaways\n\nRoutine maintenance update for the Node.js LTS release line.,Includes minor bug fixes and stability improvements.\n\n## Our Commentary\n\nDrop-in update for your local runtime. Nothing dramatic to see here.\n\nOriginal Link: https://nodejs.org/en/blog/release/v26.15.1",
+            "url": "https://digestweb.dev/articles/2026-12-17/nodejs-v26-15-1-lts-released",
+            "title": "Node.js v26.15.1 (LTS) Released",
+            "summary": "Minor maintenance release for the Node.js 26 LTS line.",
+            "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.1%20(LTS)",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/piccalilli-wrapping-up-2026-year-review",
+            "content_html": "## Summary & Key Takeaways\n\nReflects on the industry-wide pressure of AI mandates and 'tokenmaxxing' throughout 2026.,Discusses the impact of search engine AI summaries on independent publishing traffic.,Announces the unpausing of content creation and upcoming practical CSS courses for 2027.\n\n## Our Commentary\n\nIt has been exhausting watching independent publishers get hammered by zero-click AI summaries all year. Hearing folks pull back the emergency brake and recommit to real, human-authored craft feels like a much-needed breath of fresh air.\n\nOriginal Link: https://piccalil.li/blog/wrapping-up-2026/?ref=articles-rss-feed",
+            "url": "https://digestweb.dev/articles/2026-12-17/piccalilli-wrapping-up-2026-year-review",
+            "title": "Piccalilli's Year in Review: Pushing Back Against AI Mandates",
+            "summary": "Piccalilli reflects on a transformative year defined by AI mandates, traffic dips from generative summaries, and plans for 2027.",
+            "image": "https://piccalil.b-cdn.net/api/og-image?slug=wrapping-up-2026/",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/re2-pyodide-wasm-release",
+            "content_html": "## Summary & Key Takeaways\n\nBridges the gap for Google's re2 library missing native Emscripten/Pyodide builds.,Published as wheels on PyPI to allow safe regular expression parsing in browser environments.,Provides Python packaging environment markers for conditional dependency resolution.\n\n## Our Commentary\n\nWhen an ecosystem gap pops up and someone just rolls up their sleeves to ship the missing wheel themselves, you have to appreciate the open-source grit.\n\nOriginal Link: https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+            "url": "https://digestweb.dev/articles/2026-12-17/re2-pyodide-wasm-release",
+            "title": "re2-pyodide Brings Google's RegEx Engine to WebAssembly",
+            "summary": "Simon Willison packages Google's re2 library for Emscripten and Pyodide, enabling safe RegEx execution in WebAssembly.",
+            "image": "https://picsum.photos/id/255/800/450",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released",
             "content_html": "## Summary & Key Takeaways\n\n- Requires Node.js 22.22.0 or higher due to bundled chokidar updates.\n- TypeScript users must install @types/node as types now reference Node's Buffer.\n- Manual chunks no longer automatically absorb full transitive dependency subtrees.\n- Import attributes are now strictly part of module identity, removing previous warnings.\n- The output.importAttributesKey option now defaults to \"with\" instead of \"assert\".\n\n## Our Commentary\n\nMajor bundler bumps always give me a mild sense of dread, but cleaning up import attributes and chunk handling makes sense. I'm just tired of updating Node versions every time a dependency decides to move forward. At least it's finally happening.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v5.0.0",
             "url": "https://digestweb.dev/articles/2026-12-17/rollup-v5-0-0-released",
@@ -18,6 +165,54 @@
             "summary": "Rollup 5 lands with bumped Node.js requirements, breaking changes to manual chunks, and default shifts for import attributes.",
             "image": "https://opengraph.githubassets.com/50647cb919e93165a7558ec7a969043b96e1057b5f6fbd07dd48b98203fb5497/rollup/rollup/releases/tag/v5.0.0",
             "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/rollup-v5-0-2-released",
+            "content_html": "## Summary & Key Takeaways\n\nFixes issue where side effects when mutating Proxies are properly preserved.,Ensures re-export-only chunks receive correct sourcemaps.,Adds formatting adjustments for loop bodies starting with simplified expressions.\n\n## Our Commentary\n\nJust another routine patch release keeping the bundler engine humming along quietly in the background.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v5.0.2",
+            "url": "https://digestweb.dev/articles/2026-12-17/rollup-v5-0-2-released",
+            "title": "Rollup v5.0.2 Patches Proxy Mutation De-optimizations",
+            "summary": "Rollup v5.0.2 is out with bug fixes for proxy argument de-optimization and re-export chunk sourcemaps.",
+            "image": "https://opengraph.githubassets.com/fa65db37676f7f4cf9abe064ce70af033ddfe61dc53f4f34a63cd9269126f130/rollup/rollup/releases/tag/v5.0.2",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/safari-27-3-threaded-animations",
+            "content_html": "## Summary & Key Takeaways\n\nWebKit shifts CSS animations, transitions, and Web Animations API execution to background threads.,Drastically reduces main-thread jank during heavy JavaScript execution.,Brings Safari's rendering performance more closely in line with off-main-thread expectations.,Part of a massive feature push for Safari's end-of-year browser release cycle.\n\n## Our Commentary\n\nThreaded animations are a massive win for mobile web performance. Watching smooth CSS transitions survive a heavy main-thread JavaScript garbage collection freeze feels like magic.\n\nOriginal Link: https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+            "url": "https://digestweb.dev/articles/2026-12-17/safari-27-3-threaded-animations",
+            "title": "Safari 27.3 Introduces Threaded Animations for Smooth Rendering",
+            "summary": "Safari 27.3 updates WebKit to execute CSS animations, transitions, and the Web Animations API on background threads.",
+            "image": "https://webkit.org/wp-content/themes/webkit/images/preview-card.jpg",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/safari-technology-preview-259",
+            "content_html": "## Summary & Key Takeaways\n\nLatest experimental builds available for web developers testing upcoming Safari features.,Continues bug fixes across WebKit layout and rendering engines.\n\n## Our Commentary\n\nAnother preview drop for web devs testing out tomorrow's browser layout engine quirks.\n\nOriginal Link: https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
+            "url": "https://digestweb.dev/articles/2026-12-17/safari-technology-preview-259",
+            "title": "Safari Technology Preview 259 Rolls Out",
+            "summary": "Apple releases Safari Technology Preview 259 for macOS Tahoe and Golden Gate testers.",
+            "image": "https://webkit.org/wp-content/themes/webkit/images/preview-card.jpg",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/tanstack-source-private-beta-git-forge-for-ai-agents",
+            "content_html": "## Summary & Key Takeaways\n\nTanStack Source enters private beta as a git forge tailored for AI-assisted workflows.,Allows autonomous agents to interact directly with the repository via CLI, REST API, and MCP.,Engineered to keep CI secrets isolated and restrict unauthorized agent access.,Aims to rethink how human developers and AI code-writers share version control systems.\n\n## Our Commentary\n\nWe are watching the infrastructure stack slowly re-architect itself entirely around AI agents. Building a git forge where the primary citizen is an autonomous agent rather than a human clicking through a web UI feels wildly premature and completely inevitable at the exact same time.\n\nOriginal Link: https://tanstack.com/blog/tanstack-source-private-beta",
+            "url": "https://digestweb.dev/articles/2026-12-17/tanstack-source-private-beta-git-forge-for-ai-agents",
+            "title": "TanStack Enters Agentic Git Hosting with Private Beta of TanStack Source",
+            "summary": "TanStack Source is a brand-new git forge designed specifically for AI-assisted development, exposing full control to agents via CLI, REST, and MCP.",
+            "image": "https://tanstack.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=80,format=auto/blog-assets/tanstack-source-private-beta/header.png",
+            "date_modified": "2026-12-17T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-17/uk-mountains-in-the-grand-canyon-ai-experiment",
+            "content_html": "## Summary & Key Takeaways\n\nExplores geospatial reasoning capabilities using GPT-6.3 Astra.,Calculates whether the Brecon Beacons mountain range fits inside the Grand Canyon.,Demonstrates playful, unconventional use cases for generative multimodal LLMs.\n\n## Our Commentary\n\nThis is the exact kind of delightfully absurd prompt engineering we're here for. Asking an AI to invert a mountain range just to drop it into an Arizona canyon is peak internet tinkering.\n\nOriginal Link: https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+            "url": "https://digestweb.dev/articles/2026-12-17/uk-mountains-in-the-grand-canyon-ai-experiment",
+            "title": "Fitting UK Mountains Into the Grand Canyon with GPT-6.3 Astra",
+            "summary": "Simon Willison uses GPT-6.3 Astra and geospatial prompting to figure out if Welsh mountain ranges fit inside the Grand Canyon.",
+            "image": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp",
+            "date_modified": "2026-12-17T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
         },
         {
             "id": "https://digestweb.dev/articles/2026-12-16/announcing-tanstack-hotkeys-1-0",
